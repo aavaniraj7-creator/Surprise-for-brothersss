@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Brothers Day 💖</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg,#ffd6e7,#ffeaa7,#ffe0f0);
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      padding: 20px;
+    }
+
+    .page {
+      display: none;
+      width: 100%;
+      max-width: 800px;
+      background: rgba(255,255,255,0.25);
+      backdrop-filter: blur(12px);
+      border-radius: 30px;
+      padding: 40px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      animation: fade 0.8s ease;
+      z-index: 5;
+    }
+
+    #page1 {
+      display: block;
+    }
+
+    @keyframes fade {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #ff4f81;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      color: #333;
+      margin-top: 15px;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 14px 30px;
+      border: none;
+      border-radius: 50px;
+      background: #ff4f81;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(255,79,129,0.4);
+    }
+
+    button:hover {
+      transform: scale(1.08);
+    }
+
+    .emoji {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .floating {
+      position: fixed;
+      font-size: 2rem;
+      animation: float linear infinite;
+      opacity: 0.85;
+      z-index: 1;
+    }
+
+    @keyframes float {
+      from {
+        transform: translateY(100vh) rotate(0deg);
+      }
+      to {
+        transform: translateY(-120vh) rotate(360deg);
+      }
+    }
+
+    .brothers {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+      width: 250px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+
+    .card h2 {
+      margin-top: 12px;
+      color: #ff4f81;
+    }
+
+    .memory-gallery {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 25px;
+    }
+
+    .memory-gallery img {
+      width: 220px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    @media (max-width:768px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      .page {
+        padding: 25px;
+      }
+
+      .card {
+        width: 100%;
+      }
+
+      .memory-gallery img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="floating" style="left:5%; animation-duration:12s;">🍉</div>
+  <div class="floating" style="left:15%; animation-duration:18s;">🐵</div>
+  <div class="floating" style="left:28%; animation-duration:14s;">💖</div>
+  <div class="floating" style="left:40%; animation-duration:20s;">🍉</div>
+  <div class="floating" style="left:52%; animation-duration:11s;">🐒</div>
+  <div class="floating" style="left:63%; animation-duration:16s;">💗</div>
+  <div class="floating" style="left:74%; animation-duration:13s;">🍉</div>
+  <div class="floating" style="left:85%; animation-duration:19s;">🐵</div>
+  <div class="floating" style="left:93%; animation-duration:15s;">💘</div>
+
+  <!-- PAGE 1 -->
+  <div class="page" id="page1">
+    <div class="emoji">💖🐵🍉</div>
+
+    <h1>Happy Brothers Day!</h1>
+
+    <p>
+      To the two hoomans who has my whole heart 😭💖<br><br>
+      Thank you for always making life loud, funny, chaotic and full of memories.
+    </p>
+
+    <button onclick="showPage('page2')">
+      Are You Ready For The Next Part? 👀
+    </button>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page" id="page2">
+    <div class="emoji">🐒✨</div>
+
+    <h1>Choose Who You Are 💌</h1>
+
+    <div class="brothers">
+
+      <div class="card" onclick="showPage('ebyPage')">
+        <img src="ebyyyy.jpeg" alt="EBYY">
+        <h2>EBYY 💙</h2>
+      </div>
+
+      <div class="card" onclick="showPage('andhanPage')">
+        <img src="a ndhan.jpeg" alt="ANDHAN">
+        <h2>ANDHAN 💖</h2>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- EBYY PAGE -->
+  <div class="page" id="ebyPage">
+    <div class="emoji">💙🍉</div>
+
+    <h1>For EBYY ✨</h1>
+
+    <p>
+      Happy Brothers Dayy chettee 😭💖<br><br>
+      Thank you for always being protective, caring and for making me laugh even when I’m mad.
+      Life would honestly be boring without your chaos <br><br>
+      No matter how much we fight, you’ll always be one of my favorite hoomans. I love you sooooooo much you are the beeessst brotherr!!
+    </p>
+
+    <button onclick="alert('Happy Brothers Day 😭💖')">OPEN 🎁</button>
+  </div>
+
+  <!-- ANDHAN PAGE -->
+  <div class="page" id="andhanPage">
+    <div class="emoji">💖🐒</div>
+
+    <h1>For ANDHAN ✨</h1>
+
+    <p>
+      Happyyy Brothers dayyyy andhaaaaaaaaa Thank you for always being there for me through everything 😭💖<br><br>
+      You make me feel loved so much like i got the sweetest brother ever, yes i do got it. Even though you annoy me for no reason 24/7, I wouldn’t trade our bond for anything , okayy!!🍉 🍉<br><br>
+      You’ll forever be my favorite andha i love you so much and thank you so much for beign in my side alwaysss
+
+
+    </p>
+
+    <button onclick="alert('Happy Brothers Day 😭💖')">OPEN 🎁</button>
+  </div>
+
+    <script>
+    function showPage(pageId) {
+      let pages = document.querySelectorAll('.page');
+
+      pages.forEach(page => {
+        page.style.display = 'none';
+      });
+
+      document.getElementById(pageId).style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
